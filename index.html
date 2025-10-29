@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semáforo Interativo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Semáforo Bacana 😁👍</h1>
+        
+        <div class="semaforo-container">
+            <div class="semaforo">
+                <div class="luz luz-vermelha" id="vermelho"></div>
+                <div class="luz luz-amarela" id="amarelo"></div>
+                <div class="luz luz-verde" id="verde"></div>
+            </div>
+        </div>
+        
+        <div class="controles">
+            <div class="botoes-principais">
+                <button id="btn-iniciar" aria-label="Iniciar sequência automática do semáforo">Iniciar</button>
+                <button id="btn-parar" aria-label="Parar sequência e apagar todas as luzes">Parar</button>
+            </div>
+            
+            <div class="botoes-cores">
+                <button id="btn-vermelho" class="btn-cor vermelho" aria-label="Acender luz vermelha">Vermelho</button>
+                <button id="btn-amarelo" class="btn-cor amarelo" aria-label="Acender luz amarela">Amarelo</button>
+                <button id="btn-verde" class="btn-cor verde" aria-label="Acender luz verde">Verde</button>
+            </div>
+        </div>
+        
+        <div class="velocidade-container">
+            <label for="velocidade">Velocidade da sequência:</label>
+            <input type="range" id="velocidade" min="500" max="3000" value="1000" step="100">
+            <span id="velocidade-valor">1000ms</span>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
